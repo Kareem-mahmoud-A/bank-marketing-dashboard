@@ -64,7 +64,7 @@ table.mx tr.tot td{font-weight:700;border-top:1.5px solid var(--blue);border-bot
 .dbar i{position:absolute;left:0;top:1px;bottom:1px;background:var(--pale);border-radius:1px;z-index:0}
 .dbar span{position:relative;z-index:1;padding-right:2px}
 .up{color:var(--green);font-size:9px}.dn{color:var(--red);font-size:9px}
-.foot{flex:0 0 auto;font-size:9px;color:#9A9184;display:flex;justify-content:space-between;gap:14px;padding:0 2px}
+.foot{flex:0 0 auto;font-size:10px;color:#5E564B;display:flex;justify-content:space-between;gap:14px;padding:0 2px}
 .foot b{color:var(--mid);font-weight:600}
 @media (max-width:760px){
  body{height:auto;overflow:auto;display:block}
@@ -89,7 +89,7 @@ table.mx tr.tot td{font-weight:700;border-top:1.5px solid var(--blue);border-bot
  --bg:#F7F4EE;--card:#FFFDF9;--line:#E6DFD2;--ink:#221F1B;--muted:#6E665B;--green:#3F6B4A;--red:#A3402C}
 body{font-size:12.5px}
 .hd{background:#26221E;height:60px}
-.mark{background:#B4701E;border-radius:6px;color:#FFF7EC;font:600 11px/26px var(--sans,inherit);
+.mark{background:#8A5214;border-radius:6px;color:#FFF7EC;font:600 11px/26px var(--sans,inherit);
  box-shadow:none;display:grid;place-items:center;width:30px;height:30px;letter-spacing:.06em}
 .bt{font-weight:600;letter-spacing:.01em}
 .tabs .src{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#C9BFB0;padding:0 4px 6px}
@@ -128,7 +128,7 @@ body{font-size:12.5px}
       <div class="wi">
         <div class="chart" id="cW" style="flex:0 0 96px"></div>
         <div class="q">If only calls of at least <b id="wt">0s</b> are counted:</div>
-        <input id="wr" type="range" min="0" max="600" step="30" value="0">
+        <input id="wr" aria-label="Minimum call duration in seconds" type="range" min="0" max="600" step="30" value="0">
         <div class="row"><span>0s</span><span>600s</span></div>
         <div class="val" id="wv">—</div>
         <div class="pill" id="wn">—</div>
