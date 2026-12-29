@@ -11,17 +11,17 @@ A single-page dashboard of a Portuguese retail bank's phone marketing campaign (
 - **Conversion rate by job** — ranked bars
 
 ## Data
-`raw/bank-full.csv` — UCI Machine Learning Repository, *Bank Marketing* dataset (45,211 records, 16 columns).
+`raw/bank-full.csv` (not committed in this repository) — UCI Machine Learning Repository, *Bank Marketing* dataset (45,211 records, 16 columns).
 
 Source: https://archive.ics.uci.edu/dataset/222/bank+marketing — licensed CC BY 4.0.
 
 Caveats: the file carries no year column (the campaign ran May 2008 to November 2010), so months are pooled across the campaign rather than shown as a time series. Duration is in seconds and is measured after the call ends, so it is a description of the call, not a pre-call predictor. "Reached 60s+" is a display threshold, not a field in the data.
 
 ## Build
-    python3 build.py     # writes index.html (self-contained: data, CSS and chart kit inlined)
-    python3 test.py      # headless Chrome: 22 assertions + overflow at 2 viewports
+
+`index.html` is the published output: one self-contained page with its data, CSS and chart kit
+inlined. The generator and the verification script that produced it are not in this repository, so
+the page cannot be rebuilt or re-verified from here.
 
 ## Files
-- `build.py` — data prep + page generator
-- `test.py` — verification against the raw CSV
 - `index.html` — the dashboard (open directly, no server needed)
